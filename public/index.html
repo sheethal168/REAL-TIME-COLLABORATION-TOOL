@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real-Time Collaborative Notes</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Real-Time Collaborative Note-Taking Tool</h1>
+        <p class="subtitle">Built using Node.js, Express, Socket.IO and WebSocket</p>
+
+        <div class="top-bar">
+            <p id="status">Connecting...</p>
+            <p id="users">Active Users: 0</p>
+        </div>
+
+        <textarea id="editor" placeholder="Start typing your notes here..."></textarea>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
